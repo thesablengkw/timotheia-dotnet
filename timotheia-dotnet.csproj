@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>10.0</LangVersion>
+    <RootNamespace>Timotheia</RootNamespace>
+    <AssemblyName>Timotheia</AssemblyName>
+    <Description>Timotheia API client for .NET 6+ (standard library only): read agreements, preview new ones with dryRun, plan settlement.</Description>
+  </PropertyGroup>
+
+  <!-- No PackageReference items: HttpClient and System.Text.Json ship with .NET. -->
+
+</Project>
